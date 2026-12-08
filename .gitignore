@@ -1,0 +1,25 @@
+# ===== CREDENCIAIS - NUNCA COMMITAR =====
+Chaves do Kafka Connect.csv
+*.credentials
+credentials
+.env
+.env_kafka_connect
+!.env_kafka_connect.example
+*.pem
+
+# ===== DEPENDENCIAS PESADAS (baixar na instalacao) =====
+# aws-java-sdk-bundle e hadoop-aws passam de 100 MB, limite do GitHub
+*.jar
+
+# ===== VOLUMES E DADOS LOCAIS =====
+postgres/data/
+postgres/pgdata/
+data/
+*.db
+
+# ===== PYTHON / NOTEBOOK =====
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
